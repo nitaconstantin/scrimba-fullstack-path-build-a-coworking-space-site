@@ -47,11 +47,16 @@ h1 {
 }
 .item-img {
     width: 100%;
+    display: block;
     
 }
 
 .caption {
     margin: 0 25px;
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
 }
 
 .img-banner {
@@ -62,11 +67,21 @@ Challenge:
    CSS do you need to add to the parent 
    element to make this work?
 */ 
+   
     position: absolute;
     top: 0;
     left: 0;
     background-color: #cd6858;
     color: whitesmoke;
     padding: 10px;
+}
+
+button {
+    border: none;
+    background-color: #cd6858;
+    color: whitesmoke;
+    padding: 10px 15px;
+    font-weight: 700;
+    cursor: pointer;
 }
 
